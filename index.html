@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yash Shukla | AI Engineer</title>
+<meta name="description" content="Yash Shukla — AI Engineer specializing in Generative AI, RAG, Agentic AI, computer vision and full-stack development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+ --bg:#080d12;--card:#111923;--line:#243440;
+ --text:#edf4f5;--muted:#9aaab6;
+ --green:#8af56a;--cyan:#55e3d0;--purple:#a18cff;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Manrope,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;width:calc(100% - 40px);margin:auto}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font-size:22px;font-weight:800}.logo span{color:var(--green)}
+.links{display:flex;gap:25px;font-size:13px;color:var(--muted)}
+.links a:hover{color:var(--green)}
+.status{font:10px 'DM Mono';color:var(--green);border:1px solid #416247;border-radius:30px;padding:8px 12px}
+.hero{padding:105px 0 80px;position:relative;overflow:hidden}
+.hero:after{content:"AI";position:absolute;right:3%;top:10px;font-size:300px;font-weight:800;color:#75e6d008;pointer-events:none}
+.mono{font:11px 'DM Mono';letter-spacing:1.5px;color:var(--green);text-transform:uppercase}
+h1{font-size:clamp(48px,8vw,86px);line-height:1.05;letter-spacing:-5px;margin:20px 0;position:relative;z-index:1}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--green),var(--cyan));background-clip:text;color:transparent}
+.intro{max-width:680px;color:var(--muted);font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 19px;border-radius:8px;background:linear-gradient(100deg,var(--green),var(--cyan));color:#08130c;font-size:13px;font-weight:800}
+.btn.outline{background:transparent;border:1px solid var(--line);color:var(--text)}
+.meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:42px;font:11px 'DM Mono';color:var(--muted);text-transform:uppercase}
+.meta b{color:var(--text);font-weight:500}
+section{padding:70px 0;border-top:1px solid var(--line)}
+.heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.heading h2{font-size:32px;letter-spacing:-1.5px;margin-top:8px}
+.heading p{max-width:430px;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.project{background:linear-gradient(145deg,#121e29,#0d151e);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s}
+.project:hover{transform:translateY(-5px);border-color:#54745e}
+.project img{width:100%;height:220px;object-fit:cover;display:block;transition:.4s}
+.project:hover img{transform:scale(1.035)}
+.image{height:220px;overflow:hidden;position:relative;background:#17242e}
+.image:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#101923)}
+.content{padding:21px}
+.project h3{font-size:19px;letter-spacing:-.5px}
+.project p{font-size:13px;color:var(--muted);margin:11px 0 17px}
+.tags{display:flex;gap:7px;flex-wrap:wrap}
+.tag{font:10px 'DM Mono';padding:6px 8px;border:1px solid var(--line);border-radius:5px;color:#c4d3d8}
+.foot{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:13px;margin-top:16px;font:10px 'DM Mono';color:var(--green)}
+.rating{color:#eec66b}
+.stack{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stack-card{background:var(--card);border:1px solid var(--line);padding:20px;border-radius:11px}
+.stack-card small{color:var(--green);font:10px 'DM Mono'}
+.stack-card h3{font-size:15px;margin:12px 0}
+.stack-card p{font-size:12px;line-height:2;color:var(--muted)}
+.exp{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:24px 0;border-bottom:1px solid var(--line)}
+.exp:last-child{border:0}
+.date{font:11px 'DM Mono';color:var(--green)}
+.exp h3{font-size:18px}
+.exp .sub{font-size:13px;color:var(--muted);margin:3px 0 10px}
+.exp ul{padding-left:19px;color:var(--muted);font-size:13px}
+.exp li{margin:5px 0}
+.aws{margin-top:24px;padding:25px;border:1px solid #36526a;border-radius:14px;background:linear-gradient(110deg,#112438,#17152b)}
+.aws h3{font-size:24px;margin:7px 0}
+.aws p{font-size:13px;color:var(--muted)}
+.aws ul{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px;padding-left:20px;font-size:12px;color:#c6d5df}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:35px}
+.about p{font-size:16px;color:var(--muted)}
+.about strong{color:var(--text)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{padding:20px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.stat b{display:block;color:var(--green);font-size:22px}
+.stat span{font-size:11px;color:var(--muted)}
+.contact{padding:40px;background:linear-gradient(110deg,#12251d,#101a24,#17152a);border:1px solid #385c49;border-radius:15px}
+.contact h2{font-size:clamp(28px,4vw,42px);margin:10px 0}
+.contact p{color:var(--muted);font-size:13px;max-width:550px}
+footer{display:flex;justify-content:space-between;gap:15px;padding:27px 0;color:var(--muted);font:10px 'DM Mono'}
+@media(max-width:760px){
+ .links{display:none}.hero{padding:75px 0 55px}
+ h1{letter-spacing:-3px}.grid,.about{grid-template-columns:1fr}
+ .stack{grid-template-columns:repeat(2,1fr)}
+ .exp{grid-template-columns:1fr;gap:8px}
+ .heading{display:block}.heading p{margin-top:12px}
+ .aws ul{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+ .wrap{width:calc(100% - 28px)}
+ .stack{grid-template-columns:1fr 1fr}
+ footer{flex-wrap:wrap}
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<nav>
+ <a href="#" class="logo">YASH<span>.</span></a>
+ <div class="links">
+  <a href="#work">Projects</a>
+  <a href="#stack">Tech Stack</a>
+  <a href="#experience">Experience</a>
+  <a href="#about">About</a>
+ </div>
+ <a href="#contact" class="status">● AVAILABLE FOR PROJECTS</a>
+</nav>
+
+<header class="hero">
+ <div class="mono">AI ENGINEER / FULL-STACK DEVELOPER</div>
+ <h1>Building intelligent<br>solutions <em>with AI.</em></h1>
+ <p class="intro">
+ I'm Yash Shukla — an AI Engineer focused on building practical
+ AI-powered products, intelligent automation, and scalable backend
+ systems. I work across the stack, from model integration and data
+ pipelines to APIs and user-facing applications.
+ </p>
+ <div class="actions">
+  <a class="btn" href="#work">Explore My Projects ↘</a>
+  <a class="btn outline" href="https://github.com/YashShukla925" target="_blank">GitHub ↗</a>
+ </div>
+ <div class="meta">
+  <span><b>Location</b> India</span>
+  <span><b>Focus</b> GenAI · RAG · Agentic AI</span>
+  <span><b>Work</b> Client Project Delivery</span>
+ </div>
+</header>
+
+<section id="work">
+ <div class="heading">
+  <div><div class="mono">01 / CLIENT PROJECTS</div><h2>Solutions I've delivered.</h2></div>
+  <p>Selected client-side engineering work across computer vision, document intelligence, generative AI and backend systems.</p>
+ </div>
+
+ <div class="grid">
+
+  <article class="project">
+   <div class="image">
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=1000&q=85" alt="Face authentication concept">
+   </div>
+   <div class="content">
+    <h3>Face Authentication & Smart Attendance</h3>
+    <p>Developed a face-authentication and attendance solution with spoofing detection support, helping automate identity verification and attendance workflows.</p>
+    <div class="tags">
+     <span class="tag">Python</span><span class="tag">ResNet</span>
+     <span class="tag">MediaPipe</span><span class="tag">Face Recognition</span>
+     <span class="tag">Anti-Spoofing</span>
+    </div>
+    <div class="foot"><span>✓ CLIENT PROJECT DELIVERED</span><span class="rating">Client feedback on request</span></div>
+   </div>
+  </article>
+
+  <article class="project">
+   <div class="image">
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&q=85" alt="School monitoring system">
+   </div>
+   <div class="content">
+    <h3>School Activity Monitoring System</h3>
+    <p>Built a system for a school to track student and teacher activities using multiple computer-vision models, with an analytics dashboard and role-based access control.</p>
+    <div class="tags">
+     <span class="tag">ResNet</span><span class="tag">MediaPipe</span>
+     <span class="tag">Computer Vision</span><span class="tag">RBAC</span>
+     <span class="tag">Dashboard</span>
+    </div>
+    <div class="foot"><span>✓ CLIENT PROJECT DELIVERED</span><span class="rating">Client feedback on request</span></div>
+   </div>
+  </article>
+
+  <article class="project">
+   <div class="image">
+    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1000&q=85" alt="Legal AI and documents">
+   </div>
+   <div class="content">
+    <h3>Legal AI & RAG Systems</h3>
+    <p>Worked on legal document intelligence, retrieval-augmented generation, OCR pipelines, and model evaluation for answer quality and latency.</p>
+    <div class="tags">
+     <span class="tag">Python</span><span class="tag">LangChain</span>
+     <span class="tag">FAISS</span><span class="tag">RAG</span>
+     <span class="tag">PaddleOCR</span><span class="tag">AWS Rekognition</span>
+    </div>
+    <div class="foot"><span>✓ CLIENT PROJECT DELIVERED</span><span class="rating">Client feedback on request</span></div>
+   </div>
+  </article>
+
+  <article class="project">
+   <div class="image">
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1000&q=85" alt="Education and assessment">
+   </div>
+   <div class="content">
+    <h3>AI Learning & Assessment Platform</h3>
+    <p>Contributed to AI-powered question generation, lesson planning, and assessment evaluation using OCR, LLM-based grading, and asynchronous processing pipelines.</p>
+    <div class="tags">
+     <span class="tag">FastAPI</span><span class="tag">LLMs</span>
+     <span class="tag">Gemini Vision</span><span class="tag">PostgreSQL</span>
+     <span class="tag">Redis / ARQ</span>
+    </div>
+    <div class="foot"><span>✓ CLIENT PROJECT DELIVERED</span><span class="rating">Client feedback on request</span></div>
+   </div>
+  </article>
+
+  <article class="project">
+   <div class="image">
+    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1000&q=85" alt="Cloud computing and AWS">
+   </div>
+   <div class="content">
+    <h3>AWS Bedrock & AgentCore</h3>
+    <p>Currently working on agentic AI capabilities using Amazon Bedrock and AgentCore, connecting agents with knowledge, memory, and internal and external tools.</p>
+    <div class="tags">
+     <span class="tag">AWS Bedrock</span><span class="tag">AgentCore</span>
+     <span class="tag">Knowledge Bases</span><span class="tag">S3</span>
+     <span class="tag">MCP</span><span class="tag">Agent Memory</span>
+    </div>
+    <div class="foot"><span>◉ CURRENTLY IN PROGRESS</span><span class="rating">Ongoing engineering work</span></div>
+   </div>
+  </article>
+
+  <article class="project">
+   <div class="image">
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=85" alt="Backend analytics dashboard">
+   </div>
+   <div class="content">
+    <h3>Backend & AI Product Engineering</h3>
+    <p>Worked on production-oriented backend capabilities, API integrations, database migrations, background jobs, multi-tenant data handling, and deployment workflows.</p>
+    <div class="tags">
+     <span class="tag">FastAPI</span><span class="tag">Django</span>
+     <span class="tag">SQLAlchemy</span><span class="tag">Alembic</span>
+     <span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Docker</span>
+    </div>
+    <div class="foot"><span>✓ CLIENT DELIVERY EXPERIENCE</span><span class="rating">Client feedback on request</span></div>
+   </div>
+  </article>
+
+ </div>
+</section>
+
+<section id="stack">
+ <div class="heading">
+  <div><div class="mono">02 / TOOLKIT</div><h2>My technical toolkit.</h2></div>
+  <p>Technologies and tools I've worked with across professional projects and product development.</p>
+ </div>
+ <div class="stack">
+  <div class="stack-card"><small>01 / AI & GENAI</small><h3>AI Engineering</h3><p>LLMs · RAG · LangChain<br>LangGraph · OpenRouter<br>Prompt Engineering<br>Gemini Vision · Claude · GPT</p></div>
+  <div class="stack-card"><small>02 / BACKEND</small><h3>Backend Engineering</h3><p>Python · FastAPI · Django<br>REST APIs · SQLAlchemy<br>PostgreSQL · Redis<br>ARQ · Alembic</p></div>
+  <div class="stack-card"><small>03 / ML & VISION</small><h3>Machine Learning</h3><p>PyTorch · Scikit-learn<br>ResNet · MediaPipe · YOLO<br>NanoDet · OpenCV · OCR<br>TensorFlow Lite</p></div>
+  <div class="stack-card"><small>04 / CLOUD</small><h3>Cloud & Tools</h3><p>AWS · Bedrock · AgentCore<br>S3 · MCP · Docker<br>Git · CI/CD · Linux<br>FAISS · Jupyter · Postman</p></div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="heading">
+  <div><div class="mono">03 / EXPERIENCE</div><h2>Professional experience.</h2></div>
+  <p>Hands-on engineering experience delivering AI/ML products and supporting production systems.</p>
+ </div>
+
+ <div class="exp">
+  <div class="date">JAN 2026 — PRESENT</div>
+  <div>
+   <h3>AI Engineer</h3>
+   <div class="sub">AI-powered products & agentic AI engineering</div>
+   <ul>
+    <li>Working on K–12 question generation, lesson planning, and real-time AI content workflows.</li>
+    <li>Contributing to OCR-assisted assessment evaluation and LLM-based grading pipelines.</li>
+    <li>Currently exploring AWS Bedrock and AgentCore, including knowledge bases, S3 data sources, MCP integrations, agent memory, and tool connectivity.</li>
+   </ul>
+  </div>
+ </div>
+
+ <div class="exp">
+  <div class="date">SEP 2025 — DEC 2025</div>
+  <div>
+   <h3>AI Engineer</h3>
+   <div class="sub">Legal AI & document intelligence</div>
+   <ul>
+    <li>Worked on RAG pipelines using LangChain and FAISS for legal document retrieval.</li>
+    <li>Benchmarked LLM and vision-model outputs for quality and latency.</li>
+    <li>Worked with OCR pipelines, including Hindi document processing.</li>
+   </ul>
+  </div>
+ </div>
+
+ <div class="exp">
+  <div class="date">JUL 2025 — SEP 2025</div>
+  <div>
+   <h3>AI/ML Engineer</h3>
+   <div class="sub">Computer vision & edge AI</div>
+   <ul>
+    <li>Worked on face authentication, face attendance, anti-spoofing, and school activity monitoring.</li>
+    <li>Used ResNet, MediaPipe, YOLO, NanoDet, and TensorFlow Lite.</li>
+    <li>Contributed to dashboards, RBAC, and lightweight inference for edge deployment.</li>
+   </ul>
+  </div>
+ </div>
+
+ <div class="aws">
+  <div class="mono">CURRENTLY WORKING ON</div>
+  <h3>Amazon Bedrock & AgentCore</h3>
+  <p>Building and integrating agentic AI capabilities with knowledge, memory, and connected tools.</p>
+  <ul>
+   <li>Bedrock Knowledge Bases</li>
+   <li>S3 data-source integration</li>
+   <li>MCP client & server connectivity</li>
+   <li>Third-party & internal tools</li>
+   <li>Agent Runtime & Gateway</li>
+   <li>Agent memory and context</li>
+  </ul>
+ </div>
+</section>
+
+<section id="about">
+ <div class="heading">
+  <div><div class="mono">04 / ABOUT</div><h2>Engineering beyond the demo.</h2></div>
+ </div>
+ <div class="about">
+  <p>I'm a software engineer interested in the intersection of <strong>AI, backend systems, and product development</strong>. I enjoy turning complex ideas into useful applications — from RAG-powered knowledge assistants and agentic workflows to computer-vision systems and scalable APIs. I care about practical outcomes, clean architecture, and making systems work reliably beyond the prototype.</p>
+  <div class="stats">
+   <div class="stat"><b>AI + SWE</b><span>Core focus</span></div>
+   <div class="stat"><b>Client-side</b><span>Project delivery</span></div>
+   <div class="stat"><b>End-to-end</b><span>Product mindset</span></div>
+   <div class="stat"><b>Always</b><span>Learning & building</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="contact">
+  <div class="mono">05 / LET'S BUILD SOMETHING</div>
+  <h2>Have an idea? Let's make it real.</h2>
+  <p>I'm open to freelance projects, collaborations, and conversations around AI-powered products, RAG systems, backend development, and intelligent automation.</p>
+  <div class="actions">
+   <a class="btn" href="mailto:yashshuklabahdohi@gmail.com">Email Me ↗</a>
+   <a class="btn outline" href="https://www.linkedin.com/in/yash-shukla-b13956253/" target="_blank">LinkedIn ↗</a>
+   <a class="btn outline" href="https://github.com/YashShukla925" target="_blank">GitHub ↗</a>
+  </div>
+  <p style="margin-top:18px">yashshuklabahdohi@gmail.com</p>
+ </div>
+</section>
+
+<footer>
+ <span>© 2026 YASH SHUKLA</span>
+ <span>AI ENGINEERING · FULL-STACK DEVELOPMENT</span>
+ <a href="#">BACK TO TOP ↑</a>
+</footer>
+
+</div>
+</body>
+</html>
